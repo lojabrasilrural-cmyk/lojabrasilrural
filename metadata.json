@@ -1,0 +1,8 @@
+{
+  "name": "BRASIL RURAL — Moda Country, Western Wear & Agro",
+  "description": "Loja oficial BRASIL RURAL: botas texanas, chapéus, camisaria western, jaquetas e acessórios country com design contemporâneo e entrega para todo o Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
